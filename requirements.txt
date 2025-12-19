@@ -1,0 +1,6 @@
+requests
+clients
+bs4
+playwright
+React
+lucide-react
